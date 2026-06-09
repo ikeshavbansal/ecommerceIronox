@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+    --background: #050505;
+    --surface: #101010;
+
+    --primary: #d4af37;
+    --primary-hover: #e5c158;
+
+    --text: #ffffff;
+    --text-muted: #8f8f8f;
+
+    --border: #262626;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Inter, sans-serif;
+}
